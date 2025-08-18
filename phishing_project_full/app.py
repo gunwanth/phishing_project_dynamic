@@ -8,6 +8,8 @@ from .phishing_detector import PhishingDetector
 from .auth import login_block
 from .notifier import send_notification
 
+import utils.transport
+import utils.session
 # ----------------- Page Setup -----------------
 st.set_page_config(page_title="Phishing Email Detector", layout="wide")
 st.title("📬 Gmail Inbox - Phishing Detection")
